@@ -1,0 +1,75 @@
+/**
+ * Home Page Styles
+ */
+
+/* Dark Mode Styles */
+[data-bs-theme="dark"] body {
+    background-color: #212529;
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] .item-section {
+    background-color: #2b3035 !important;
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] .solid-color {
+    background-color: #343a40;
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] h1,
+[data-bs-theme="dark"] h2,
+[data-bs-theme="dark"] h3,
+[data-bs-theme="dark"] h4,
+[data-bs-theme="dark"] h5 {
+    color: #85c1fd !important;
+}
+
+/* Additional dark mode styles for home page specific elements */
+[data-bs-theme="dark"] .custom-hover {
+    background-color: #343a40 !important;
+    color: #f0f0f0 !important;
+}
+
+[data-bs-theme="dark"] .custom-hover h4 {
+    color: #85c1fd !important;
+}
+
+[data-bs-theme="dark"] .custom-hover p {
+    color: #f0f0f0 !important;
+}
+
+[data-bs-theme="dark"] .custom-btn {
+    background-color: #343a40 !important;
+    color: #85c1fd !important;
+    border: 1px solid #6c757d;
+}
+
+[data-bs-theme="dark"] .custom-btn:hover {
+    color: #a5d5ff !important;
+}
+
+[data-bs-theme="dark"] a.text-dark {
+    color: #f0f0f0 !important;
+}
+
+[data-bs-theme="dark"] #services_section,
+[data-bs-theme="dark"] .info-section {
+    background-color: #2b3035 !important;
+    color: #f0f0f0 !important;
+}
+
+[data-bs-theme="dark"] #services_heading {
+    color: #85c1fd !important;
+}
+
+/* Card titles and button text in dark mode */
+[data-bs-theme="dark"] .card-title,
+[data-bs-theme="dark"] .btn {
+    color: #f0f0f0 !important;
+}
+
+[data-bs-theme="dark"] .btn:hover {
+    color: rgb(1, 1, 1) !important;
+}

@@ -1,0 +1,159 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* Global */
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+}
+html {
+  scroll-behavior: smooth;
+}
+main {
+  padding-top: 80px;
+}
+
+/* Navigation */
+.nav-link {
+  color: rgb(21, 114, 173, 100%) !important;
+  font-weight: 500;
+}
+.nav-link:hover {
+  color: rgb(85, 190, 255) !important;
+}
+.dropdown-item {
+  color: rgb(21, 114, 173, 100%) !important;
+  font-weight: 500;
+}
+.dropdown-item:hover {
+  color: rgb(85, 190, 255) !important;
+}
+#icon {
+  font-family: "Kameron", serif;
+  color: rgb(21, 114, 173, 100%);
+  font-size: larger;
+  font-weight: 1000;
+}
+#icon:hover {
+  color: rgb(85, 190, 255);
+}
+li {
+  font-family: "Inter", sans-serif;
+}
+.nav-text {
+  font-family: "Inter", sans-serif;
+}
+.navbar-nav {
+  display: flex;
+  justify-content: center;
+  width: 90%;
+}
+.nav-item {
+  padding: 0 10px;
+}
+
+/* Shadows & Effects */
+.drop-shadow {
+  box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.4);
+}
+.navbar-blur {
+  background-color: rgba(255, 255, 255, 0.479);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Sections */
+.item-section {
+  border-radius: 30px !important;
+}
+.solid-color {
+  background-color: #fff;
+  color: black;
+}
+#services_section {
+  background-color: white;
+  box-shadow: 5px 5px 15px rgba(9, 9, 9, 0.4);
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+.container-md {
+  background-color: #fff;
+}
+
+/* Typography */
+.f-inter {
+  font-family: "Inter", sans-serif;
+}
+.f-kameron {
+  font-family: "Kameron", serif;
+}
+.f-Mont {
+  font-family: "Montserrat", sans-serif;
+}
+#services_heading {
+  font-family: "Montserrat", sans-serif;
+  color: rgb(24, 67, 134);
+}
+h4 {
+  font-family: "Montserrat", sans-serif;
+}
+h1 {
+  line-height: 25px;
+  -webkit-text-stroke: 0.4px black;
+}
+
+/* Layout Helpers */
+.x5 {
+  display: flex;
+  align-items: center;
+  height: 200px;
+  margin-left: 10px;
+}
+#main {
+  height: 100vh;
+  object-fit: cover;
+}
+#txt {
+  display: flex;
+  align-content: center;
+}
+
+/* Buttons */
+button {
+  border: 2px solid rgb(24, 67, 134);
+  font-family: "Montserrat", sans-serif;
+  background-color: rgb(24, 67, 134);
+  color: #fff;
+}
+button:hover {
+  transition: background-color 0.5s ease;
+  background-color: rgb(24, 67, 134) !important;
+  color: white !important;
+}
+.custom-btn {
+  width: 200px;
+  height: 50px;
+}
+.custom-hover {
+  transition: background-color 0.5s ease;
+}
+.custom-hover:hover {
+  background-color: rgb(24, 67, 134);
+  color: white;
+}
+
+/* Images */
+.service-img {
+  height: 200px;
+  object-fit: cover;
+  border-radius: 0.75rem;
+}
+
+/* Forms */
+textarea::placeholder {
+  color: white;
+}

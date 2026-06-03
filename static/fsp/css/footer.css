@@ -1,0 +1,158 @@
+/**
+ * Footer Styles
+ * Responsive footer with contact form
+ */
+
+/* Footer Base Styles */
+#footer {
+    background-color: rgb(24, 67, 134);
+    color: #fff;
+}
+
+/* Footer Links */
+#footer a {
+    transition: all 0.3s ease;
+}
+
+#footer a:hover {
+    opacity: 0.8;
+    transform: translateX(3px);
+}
+
+/* Contact Form Styles - Light Mode */
+.contact-form .form-control {
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 2px solid rgba(21, 114, 173, 0.3);
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+.contact-form .form-control:focus {
+    background-color: #fff;
+    border-color: rgb(21, 114, 173);
+    box-shadow: 0 0 0 0.2rem rgba(21, 114, 173, 0.25);
+    color: #333;
+}
+
+.contact-form .form-control::placeholder {
+    color: rgba(51, 51, 51, 0.6);
+}
+
+/* Send Button - Light Mode */
+.contact-form .btn-send {
+    background-color: #fff;
+    color: rgb(24, 67, 134);
+    border: 2px solid #fff;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.contact-form .btn-send:hover {
+    background-color: rgb(21, 114, 173);
+    color: #fff;
+    border-color: rgb(21, 114, 173);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Dark Mode Styles */
+[data-bs-theme="dark"] #footer {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+}
+
+[data-bs-theme="dark"] .contact-form .form-control {
+    background-color: rgba(55, 80, 104, 0.3);
+    border: 2px solid rgba(55, 80, 104, 0.5);
+    color: #e0e0e0;
+}
+
+[data-bs-theme="dark"] .contact-form .form-control:focus {
+    background-color: rgba(55, 80, 104, 0.5);
+    border-color: #85c1fd;
+    box-shadow: 0 0 0 0.2rem rgba(133, 193, 253, 0.25);
+    color: #fff;
+}
+
+[data-bs-theme="dark"] .contact-form .form-control::placeholder {
+    color: rgba(224, 224, 224, 0.5);
+}
+
+/* Send Button - Dark Mode */
+[data-bs-theme="dark"] .contact-form .btn-send {
+    background-color: #375068;
+    color: #e0e0e0;
+    border: 2px solid #375068;
+}
+
+[data-bs-theme="dark"] .contact-form .btn-send:hover {
+    background-color: #85c1fd;
+    color: #1a1a2e;
+    border-color: #85c1fd;
+}
+
+/* Form Error/Success Messages */
+.form-message {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    display: none;
+}
+
+.form-message.success {
+    background-color: rgba(40, 167, 69, 0.2);
+    border: 1px solid rgba(40, 167, 69, 0.5);
+    color: #28a745;
+}
+
+.form-message.error {
+    background-color: rgba(220, 53, 69, 0.2);
+    border: 1px solid rgba(220, 53, 69, 0.5);
+    color: #dc3545;
+}
+
+[data-bs-theme="dark"] .form-message.success {
+    background-color: rgba(40, 167, 69, 0.3);
+    color: #5cb85c;
+}
+
+[data-bs-theme="dark"] .form-message.error {
+    background-color: rgba(220, 53, 69, 0.3);
+    color: #e57373;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #footer .row {
+        gap: 20px;
+    }
+    
+    #footer h5 {
+        font-size: 1.1rem;
+        margin-bottom: 15px;
+    }
+    
+    #footer .btn {
+        font-size: 0.85rem;
+        padding: 6px 12px;
+    }
+}
+
+@media (max-width: 576px) {
+    #footer .container {
+        padding: 20px 15px;
+    }
+    
+    #footer h5 {
+        font-size: 1rem;
+    }
+    
+    .contact-form .form-control {
+        font-size: 0.9rem;
+    }
+    
+    #footer a {
+        font-size: 0.9rem;
+    }
+}

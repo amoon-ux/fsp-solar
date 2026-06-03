@@ -1,0 +1,55 @@
+/**
+ * Edit Product Page Styles
+ */
+
+/* Dark Mode Styles */
+[data-bs-theme="dark"] body {
+    background-color: #212529;
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] .item-section {
+    background-color: #2b3035 !important;
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] .solid-color {
+    background-color: #343a40;
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] h1,
+[data-bs-theme="dark"] h2,
+[data-bs-theme="dark"] h3,
+[data-bs-theme="dark"] h4,
+[data-bs-theme="dark"] h5 {
+    color: #85c1fd !important;
+}
+
+/* Admin specific styles */
+.admin-form-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+[data-bs-theme="dark"] .form-control,
+[data-bs-theme="dark"] .form-select {
+    background-color: #343a40;
+    border-color: #495057;
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] .form-control:focus,
+[data-bs-theme="dark"] .form-select:focus {
+    background-color: #3b4248;
+    color: #f0f0f0;
+    border-color: #85c1fd;
+}
+
+[data-bs-theme="dark"] .form-label {
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] .text-muted {
+    color: #b0b0b0 !important;
+}

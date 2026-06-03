@@ -1,0 +1,73 @@
+/**
+ * Services Page Styles
+ * Consistent with FSP design theme
+ */
+
+/* Dark Mode Styles */
+[data-bs-theme="dark"] body {
+    background-color: #212529;
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] .item-section {
+    background-color: #2b3035 !important;
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] .solid-color {
+    background-color: #343a40;
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] h1,
+[data-bs-theme="dark"] h2,
+[data-bs-theme="dark"] h3,
+[data-bs-theme="dark"] h4,
+[data-bs-theme="dark"] h5 {
+    color: #85c1fd !important;
+}
+
+[data-bs-theme="dark"] .custom-hover {
+    background-color: #343a40 !important;
+    color: #f0f0f0 !important;
+}
+
+[data-bs-theme="dark"] .custom-hover h4,
+[data-bs-theme="dark"] .custom-hover p {
+    color: #f0f0f0 !important;
+}
+
+[data-bs-theme="dark"] .custom-btn {
+    background-color: #343a40 !important;
+    color: #f0f0f0 !important;
+    border: 1px solid #6c757d;
+}
+
+[data-bs-theme="dark"] a.text-dark {
+    color: #f0f0f0 !important;
+}
+
+[data-bs-theme="dark"] .info-section {
+    background-color: #2b3035 !important;
+    color: #f0f0f0 !important;
+}
+
+/* Service Images */
+.service-img {
+    transition: transform 0.3s ease;
+}
+
+.custom-hover:hover .service-img {
+    transform: scale(1.05);
+}
+
+/* Info Section Responsive */
+@media (max-width: 768px) {
+    .info-section .row {
+        flex-direction: column;
+    }
+    
+    .info-section img {
+        margin-bottom: 1rem;
+    }
+}

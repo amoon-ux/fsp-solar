@@ -1,0 +1,109 @@
+/**
+ * Navbar Common Styles
+ * Consistent navbar styling across all pages
+ */
+
+/* Navbar Links - Light Mode */
+.nav-link {
+    color: rgb(21, 114, 173, 100%) !important;
+    font-weight: 700;
+}
+
+.nav-link:hover {
+    color: rgb(85, 190, 255) !important;
+}
+
+.dropdown-item {
+    color: rgb(21, 114, 173, 100%) !important;
+    font-weight: 700;
+}
+
+.dropdown-item:hover {
+    color: rgb(85, 190, 255) !important;
+}
+
+/* Navbar Brand */
+.navbar-brand span {
+    color: rgb(21, 114, 173, 100%) !important;
+    font-weight: bold;
+}
+
+/* Navbar Icon */
+#icon {
+    font-family: "Kameron", serif;
+    color: rgb(21, 114, 173, 100%);
+    font-size: larger;
+    font-weight: 1000;
+}
+
+#icon:hover {
+    color: rgb(85, 190, 255);
+}
+
+/* Dark Mode - Same styling as light mode for navbar */
+[data-bs-theme="dark"] .nav-link {
+    color:#375068 !important;
+    font-weight: 700;
+}
+
+[data-bs-theme="dark"] .nav-link:hover {
+    color: #85c1fd !important;
+}
+
+[data-bs-theme="dark"] .dropdown-item {
+    color: #375068   !important;
+    font-weight: 700;
+}
+
+[data-bs-theme="dark"] .dropdown-item:hover {
+    color: #85c1fd !important;
+}
+
+[data-bs-theme="dark"] .navbar-brand span {
+    color:#375068 !important;
+    font-weight: bold;
+}
+[data-bs-theme="dark"] .navbar-brand span:hover {
+    color:#85c1fd !important;
+}
+
+[data-bs-theme="dark"] #icon {
+    color: #375068;
+}
+
+[data-bs-theme="dark"] #icon:hover {
+    color: #85c1fd;
+}
+
+/* Theme Toggle Button */
+#themeToggle {
+    border: none;
+    background: none;
+}
+
+#themeToggle:hover {
+    background-color: transparent !important;
+}
+
+#themeToggle:focus {
+    box-shadow: none;
+}
+
+/* Theme Icon - Light Mode */
+#themeIcon {
+    color: rgb(21, 114, 173, 100%) !important;
+    transition: color 0.3s ease;
+}
+
+#themeIcon:hover {
+    color: rgb(85, 190, 255) !important;
+}
+
+/* Theme Icon - Dark Mode */
+[data-bs-theme="dark"] #themeIcon {
+    color: #375068 !important;
+}
+
+[data-bs-theme="dark"] #themeIcon:hover {
+    color: #85c1fd !important;
+}

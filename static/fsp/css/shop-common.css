@@ -1,0 +1,147 @@
+/* Common Shop Styles */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+/* Section Styles */
+.drop-shadow {
+  box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.4);
+}
+
+.item-section {
+  background-color: white !important;
+  border-radius: 30px !important;
+  overflow: hidden;
+  padding: 15px !important;
+}
+
+.item-section:hover {
+  background-color: rgb(24, 67, 134, 100%) !important;
+  color: white;
+  transition: background-color 0.5s ease-in-out;
+}
+
+.item-section .row {
+  background-color: inherit !important;
+}
+
+.solid-color {
+  background-color: #fff;
+  color: black;
+  transition: transform 0.3s ease-in-out;
+  max-width: 95%;
+  margin: 0 auto;
+}
+
+.solid-color:hover {
+  transform: scale(1.08);
+}
+
+.x5 {
+  display: flex;
+  align-items: center;
+  height: 200px;
+  margin-left: 10px;
+}
+
+/* Font Utilities */
+.f-inter {
+  font-family: "Inter", sans-serif;
+}
+
+.f-kameron {
+  font-family: "Kameron", serif;
+}
+
+.f-Mont {
+  font-family: "Montserrat", sans-serif;
+}
+
+/* Layout */
+main {
+  padding-top: 80px;
+}
+
+/* Star Rating */
+.star-rating {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 10px;
+  justify-content: flex-start;
+}
+
+.star {
+  font-size: 24px;
+  cursor: pointer;
+  color: #ddd;
+  transition: all 0.2s ease;
+}
+
+.star:hover,
+.star.active {
+  color: #ffc107;
+  text-shadow: 0 0 8px rgba(255, 193, 7, 0.6);
+  filter: drop-shadow(0 0 3px rgba(255, 193, 7, 0.5));
+}
+
+.star-rating:hover .star {
+  color: #ffc107;
+  text-shadow: 0 0 8px rgba(255, 193, 7, 0.6);
+  filter: drop-shadow(0 0 3px rgba(255, 193, 7, 0.5));
+}
+
+.star-rating .star.rated {
+  color: #ffc107;
+  text-shadow: 0 0 8px rgba(255, 193, 7, 0.6);
+  filter: drop-shadow(0 0 3px rgba(255, 193, 7, 0.5));
+}
+
+/* Dark Mode Styles */
+[data-bs-theme="dark"] body {
+  background-color: #212529;
+  color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] .item-section {
+  background-color: #2b3035 !important;
+  color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] .solid-color {
+  background-color: #343a40;
+  color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] h1,
+[data-bs-theme="dark"] h2,
+[data-bs-theme="dark"] h3,
+[data-bs-theme="dark"] h4,
+[data-bs-theme="dark"] h5 {
+  color: #85c1fd !important;
+}
+
+[data-bs-theme="dark"] .card-title {
+  color: #f0f0f0 !important;
+}
+
+[data-bs-theme="dark"] .card-text {
+  color: #d0d0d0 !important;
+}
+
+[data-bs-theme="dark"] .btn-primary {
+  background-color: rgb(21, 114, 173) !important;
+  border-color: rgb(21, 114, 173) !important;
+  color: #ffffff !important;
+}
+
+[data-bs-theme="dark"] .btn-primary:hover {
+  background-color: rgb(85, 190, 255) !important;
+  border-color: rgb(85, 190, 255) !important;
+}

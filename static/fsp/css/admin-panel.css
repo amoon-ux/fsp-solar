@@ -1,0 +1,151 @@
+/**
+ * Admin Panel Specific Styles
+ */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+/* Sections */
+.drop-shadow {
+    box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.4);
+}
+
+.item-section {
+    background-color: white !important;
+    border-radius: 30px !important;
+    overflow: hidden;
+    padding: 15px !important;
+}
+
+.item-section:hover {
+    background-color: rgb(24, 67, 134, 100%) !important;
+    color: white;
+    transition: background-color 0.5s ease-in-out;
+}
+
+.item-section .row {
+    background-color: inherit !important;
+}
+
+.solid-color {
+    background-color: #fff;
+    color: black;
+    transition: transform 0.3s ease-in-out;
+    max-width: 95%;
+    margin: 0 auto;
+}
+
+.solid-color:hover {
+    transform: scale(1.08);
+}
+
+/* Buttons */
+.no-hover-effect {
+    background-color: #dc3545 !important;
+    border-color: #dc3545 !important;
+}
+
+.no-hover-effect:hover,
+.no-hover-effect:focus,
+.no-hover-effect:active {
+    background-color: #dc3545 !important;
+    border-color: #dc3545 !important;
+}
+
+/* Utility */
+.x5 {
+    display: flex;
+    align-items: center;
+    height: 200px;
+    margin-left: 10px;
+}
+
+/* Fonts */
+.f-inter {
+    font-family: "Inter", sans-serif;
+}
+
+.f-kameron {
+    font-family: "Kameron", serif;
+}
+
+.f-Mont {
+    font-family: "Montserrat", sans-serif;
+}
+
+/* Layout */
+main {
+    padding-top: 80px;
+}
+
+/* Admin Form Container */
+.admin-form-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Dark Mode Styles */
+[data-bs-theme="dark"] body {
+    background-color: #212529;
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] .item-section {
+    background-color: #2b3035 !important;
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] .solid-color {
+    background-color: #343a40;
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] h1,
+[data-bs-theme="dark"] h2,
+[data-bs-theme="dark"] h3,
+[data-bs-theme="dark"] h4,
+[data-bs-theme="dark"] h5 {
+    color: #85c1fd !important;
+}
+
+[data-bs-theme="dark"] .form-control,
+[data-bs-theme="dark"] .form-select {
+    background-color: #343a40;
+    border-color: #495057;
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] .form-control:focus,
+[data-bs-theme="dark"] .form-select:focus {
+    background-color: #3b4248;
+    color: #f0f0f0;
+    border-color: #85c1fd;
+}
+
+[data-bs-theme="dark"] .form-label {
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] .table {
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] .table thead {
+    color: #85c1fd;
+}
+
+[data-bs-theme="dark"] p {
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] .text-muted {
+    color: #b0b0b0 !important;
+}

@@ -1,0 +1,69 @@
+/**
+ * Authentication Pages Styles (Login & Signup)
+ */
+
+/* Dark Mode Styles */
+[data-bs-theme="dark"] body {
+    background-color: #212529;
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] .item-section {
+    background-color: #2b3035 !important;
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] .solid-color {
+    background-color: #343a40;
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] h1,
+[data-bs-theme="dark"] h2,
+[data-bs-theme="dark"] h3,
+[data-bs-theme="dark"] h4,
+[data-bs-theme="dark"] h5 {
+    color: #85c1fd !important;
+}
+
+/* Auth Form Container */
+.admin-form-container {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+[data-bs-theme="dark"] .form-control,
+[data-bs-theme="dark"] .form-select {
+    background-color: #343a40;
+    border-color: #495057;
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] .form-control:focus,
+[data-bs-theme="dark"] .form-select:focus {
+    background-color: #3b4248;
+    color: #f0f0f0;
+    border-color: #85c1fd;
+}
+
+[data-bs-theme="dark"] .form-label {
+    color: #f0f0f0;
+}
+
+[data-bs-theme="dark"] .alert-danger {
+    background-color: #5a2a2a;
+    border-color: #8a3a3a;
+    color: #ffc0c0;
+}
+
+[data-bs-theme="dark"] a {
+    color: #85c1fd;
+}
+
+[data-bs-theme="dark"] a:hover {
+    color: #a5d5ff;
+}
+
+[data-bs-theme="dark"] p {
+    color: #f0f0f0;
+}
